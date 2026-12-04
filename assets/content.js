@@ -18,6 +18,7 @@ const HERO = [
   ["assets/photos/37.jpg", "50% 30%", "wide"],
   ["assets/photos/76.jpg", "50% 28%", "wide"],
   ["assets/photos/29.jpg", "58% 50%", "both"],
+  ["assets/photos/budzceremony.jpg", "58% 50%", "both"],
   ["assets/photos/40.jpg", "47% 40%", "both"]
 ];
 
